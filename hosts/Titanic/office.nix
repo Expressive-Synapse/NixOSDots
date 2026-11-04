@@ -4,6 +4,7 @@
     libreoffice
     obsidian
     keepassxc
+    mullvad
     mullvad-vpn
     tutanota-desktop
     ghostty

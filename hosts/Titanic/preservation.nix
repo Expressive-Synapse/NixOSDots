@@ -40,6 +40,8 @@
           ".config/dolphin-emu"
           ".config/input-remapper-2"
           ".config/obs-studio"
+          ".config/Mullvad VPN"
+          ".config/tutanota-desktop"
 
           ".local/share/atuin"
           ".local/share/keyrings"

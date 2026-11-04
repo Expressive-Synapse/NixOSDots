@@ -4,7 +4,8 @@
     libreoffice
     obsidian
     keepassxc
-    proton-vpn
+    mullvad-vpn
+    tutanota-desktop
     ghostty
     gimp
     anytype

@@ -4,7 +4,7 @@
 disko.devices = {
   disk = {
     disk0 = {
-      device = "/dev/sdb";
+      device = "/dev/sda";
       type = "disk";
       content = {
         type = "gpt";

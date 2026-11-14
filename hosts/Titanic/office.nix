@@ -9,6 +9,7 @@
     tutanota-desktop
     ghostty
     gimp
+    inkscape
     anytype
     (discord.override {
       withOpenASAR = false;

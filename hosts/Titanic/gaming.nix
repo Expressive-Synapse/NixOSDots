@@ -33,6 +33,7 @@
         mupen64plus
       ]
     ))
+    #Dolphin and needed libraries
     dolphin-emu
     (lutris.override {
       extraLibraries = pkgs: [
@@ -42,6 +43,7 @@
     })
     mangohud
     protontricks
+    protonplus
     parsec-bin
 
     prismlauncher

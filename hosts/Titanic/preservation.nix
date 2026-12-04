@@ -42,6 +42,7 @@
           ".config/obs-studio"
           ".config/Mullvad VPN"
           ".config/tutanota-desktop"
+          ".config/calibre"
 
           ".local/share/atuin"
           ".local/share/keyrings"

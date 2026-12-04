@@ -132,8 +132,13 @@
   services.clamav.scanner.enable = false;
 
   networking.firewall.enable = true;
-  networking.firewall.allowedTCPPorts = [ 30000 ]; # FoundryVTT
-  networking.firewall.allowedUDPPorts = [ 30000 ];
+  networking.firewall.allowedTCPPorts = [
+     30000 #FoundryVTT
+     9090 #Calibre
+   ];
+  networking.firewall.allowedUDPPorts = [
+    30000 #FoundryVTT
+   ];
   ###################################################
   #                    Location                     #
   ###################################################

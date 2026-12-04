@@ -11,6 +11,7 @@
     gimp
     inkscape
     anytype
+    calibre
     (discord.override {
       withOpenASAR = false;
       withVencord = true;

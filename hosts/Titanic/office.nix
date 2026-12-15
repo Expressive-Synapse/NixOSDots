@@ -12,6 +12,7 @@
     inkscape
     anytype
     calibre
+    dux-files
     (discord.override {
       withOpenASAR = false;
       withVencord = true;
